@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After you have a domain, update this line:
+Sitemap: https://www.yourdomain.com/sitemap.xml
