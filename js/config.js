@@ -13,7 +13,7 @@ window.POPHR_CONFIG = {
   // 2) Where diagnostic emails get sent.
   //    Create a free form at https://formspree.io, copy its endpoint
   //    (looks like https://formspree.io/f/abcdwxyz) and paste it here.
-  formEndpoint: "https://formspree.io/f/YOUR-FORM-ID",
+  formEndpoint: "https://formspree.io/f/xyejyvkk",
 
   // 3) Optional trust line in the hero (right side). Leave "" to show nothing.
   //    Example: "Currently embedded with 6 scaling teams" (only if true!)
