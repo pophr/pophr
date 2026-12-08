@@ -27,7 +27,7 @@ window.POPHR_CONFIG = {
     "manager-turnover": {
       headline: "Your best individual contributors are becoming your worst-supported managers.",
       subhead: "Most scaling companies promote their strongest people and hope. POP HR owns the People layer — role clarity, leadership expectations, and a real manager coaching cadence — as fractional people leadership for teams from 10 to 500.",
-      proof: "Series B fintech, 80 → 240 people: regretted attrition fell from 18% to 7% after we installed a manager coaching cadence."
+      proof: ""
     },
     "compliance": {
       headline: "You're employing people in states you haven't fully accounted for. That's a fine waiting to happen.",
@@ -37,7 +37,7 @@ window.POPHR_CONFIG = {
     "onboarding-chaos": {
       headline: "You're hiring fast. Your new people are ramping slow. The gap is your onboarding, not your talent.",
       subhead: "POP HR owns the Processes layer — onboarding that ramps in days, performance cycles, and full employee-lifecycle workflows — as fractional people leadership for teams from 10 to 500.",
-      proof: "Series B fintech, 80 → 240 people: time-to-productivity for new hires fell 40% after we rebuilt onboarding."
+      proof: ""
     }
   },
 
