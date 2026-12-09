@@ -38,6 +38,7 @@
   <!-- Site settings (links, hooks). Tiny local file. -->
   <script src="js/config.js"></script>
   <script src="js/main.js" defer></script>
+  <script src="js/logo-anim.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -72,7 +73,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="header-logo" href="./" aria-label="POP HR home">
-        <img src="assets/pop-hr-logo.png" alt="POP HR — People · Operations · Processes" width="376" height="102">
+        <img src="assets/pop-hr-logo.svg" alt="POP HR — People · Operations · Processes" width="376" height="102">
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="#system">The System</a>
@@ -127,6 +128,13 @@
       <div class="container">
         <p class="eyebrow">What we own</p>
         <h2 class="statement">People, operations, and processes fail when they're not aligned. We own all three as one system.</h2>
+
+        <figure class="pop-anim-wrap">
+          <div class="pop-anim" id="pop-anim">
+            <img src="assets/pop-hr-logo.svg" alt="POP HR — People · Operations · Processes" width="376" height="102">
+          </div>
+          <button class="pop-anim-replay" id="pop-anim-replay" type="button">Replay ↻</button>
+        </figure>
 
         <div class="pillars">
           <article class="pillar">

@@ -153,6 +153,17 @@ p { margin: 0 0 1rem; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
 }
 
+/* ---------- B · Logo assembly animation ---------- */
+.pop-anim-wrap { position: relative; margin: 40px 0 0; background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--navy); padding: 28px 24px 20px; }
+.pop-anim { aspect-ratio: 820 / 260; display: flex; align-items: center; justify-content: center; }
+.pop-anim svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.pop-anim img { width: min(100%, 790px); height: auto; }
+.pop-anim .pa-lab { font-family: var(--sans); font-weight: 600; font-size: 15px; fill: var(--slate); }
+.pop-anim .pa-num { font-family: var(--serif); font-size: 17px; fill: var(--slate); }
+.pop-anim-replay { position: absolute; right: 14px; bottom: 10px; background: none; border: 0; padding: 6px 8px; font: 500 .78rem var(--sans); color: var(--muted); cursor: pointer; }
+.pop-anim-replay:hover { color: var(--navy); }
+@media (max-width: 600px) { .pop-anim-wrap { padding: 20px 10px 30px; } }
+
 /* ---------- B · Pillars ---------- */
 .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 48px 0 40px; }
 .pillar {
