@@ -90,6 +90,7 @@
 
   function renderQuestion(focus) {
     clear();
+    root.classList.add('is-active');
     var q = QUESTIONS[step];
 
     var progress = el('div', { class: 'diag-progress', 'aria-hidden': 'true' });
@@ -228,7 +229,7 @@
     });
 
     var preview = el('figure', { class: 'unlock-preview' }, [
-      el('img', { src: 'assets/report-preview.png', width: '594', height: '702', loading: 'lazy',
+      el('img', { src: 'assets/report-preview.png' + (window.POPHR_V ? '?v=' + window.POPHR_V : ''), width: '594', height: '702', loading: 'lazy',
         alt: 'Sample of the two-page PDF breakdown report: score, tier, pillar-by-pillar analysis, three risks and first two moves.' }),
       el('figcaption', { text: 'Sample report' })
     ]);

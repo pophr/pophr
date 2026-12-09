@@ -21,7 +21,7 @@
     if (loading) return loading;
     loading = new Promise(function (resolve, reject) {
       var s = document.createElement('script');
-      s.src = 'js/diagnostic.js';
+      s.src = 'js/diagnostic.js' + (window.POPHR_V ? '?v=' + window.POPHR_V : '');
       s.async = true;
       s.onload = resolve;
       s.onerror = reject;

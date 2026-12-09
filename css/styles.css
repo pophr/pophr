@@ -243,11 +243,11 @@ p { margin: 0 0 1rem; }
 .diag-shell {
   background: var(--white);
   border: 1px solid var(--line);
-  min-height: 560px;           /* reserved height = no layout shift */
   padding: 40px;
-  max-width: 860px;
 }
-@media (max-width: 600px) { .diag-shell { padding: 28px 22px; min-height: 620px; } }
+/* Once started, keep a steady height so the box doesn't jump between questions */
+.diag-shell.is-active { min-height: 560px; max-width: 860px; }
+@media (max-width: 600px) { .diag-shell { padding: 28px 22px; } .diag-shell.is-active { min-height: 620px; } }
 .diag-intro { max-width: 560px; }
 .diag-intro p { color: var(--slate); font-size: 1.05rem; margin-bottom: 28px; }
 
@@ -316,7 +316,15 @@ p { margin: 0 0 1rem; }
 .diag-restart { margin-top: 20px; }
 
 /* ---------- 02 · Example result + pillar icons ---------- */
-.diag-intro-grid { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; }
+.diag-intro-grid { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
+.diag-intro .diag-intro-main > p:first-child { max-width: 620px; }
+.diag-start { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.diag-intro .diag-assure { margin: 0; font-size: .85rem; color: var(--muted); }
+.diag-intro .diag-covers-title { margin: 34px 0 12px; padding-top: 22px; border-top: 1px solid var(--gray); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--slate); }
+.diag-covers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; }
+.diag-covers li { display: flex; align-items: center; gap: 12px; font-weight: 600; color: var(--navy); font-size: .95rem; line-height: 1.3; }
+.diag-covers .pic { width: 24px; height: 24px; }
+.diag-covers small { display: block; font-weight: 500; font-size: .75rem; color: var(--muted); margin-top: 2px; }
 .diag-sample { background: var(--gray); padding: 22px 22px 16px; }
 .diag-intro .diag-sample p { margin: 0; color: var(--navy); }
 .diag-intro .diag-sample .diag-sample-tag { font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--slate); margin-bottom: 10px; }
@@ -331,7 +339,8 @@ p { margin: 0 0 1rem; }
 .pic { width: 18px; height: 18px; fill: #1f263e; flex: none; }
 .pbar-label span { display: inline-flex; align-items: center; gap: 8px; }
 .pbar-label .pic { width: 22px; height: 22px; }
-@media (max-width: 760px) { .diag-intro-grid { grid-template-columns: 1fr; gap: 28px; } .diag-sample { max-width: 340px; } }
+@media (max-width: 860px) { .diag-intro-grid { grid-template-columns: 1fr; gap: 28px; } .diag-sample { max-width: 360px; } }
+@media (max-width: 520px) { .diag-covers { grid-template-columns: 1fr; } }
 
 /* ---------- F · Closing CTA ---------- */
 .cta-band { background: var(--gray); border-left: 4px solid var(--navy); padding: 48px; }

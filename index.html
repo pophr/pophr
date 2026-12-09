@@ -33,12 +33,14 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"></noscript>
 
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261208c">
 
+  <!-- Site version: change this whenever you publish, so browsers fetch fresh files -->
+  <script>window.POPHR_V = '20261208c';</script>
   <!-- Site settings (links, hooks). Tiny local file. -->
-  <script src="js/config.js"></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/logo-anim.js" defer></script>
+  <script src="js/config.js?v=20261208c"></script>
+  <script src="js/main.js?v=20261208c" defer></script>
+  <script src="js/logo-anim.js?v=20261208c" defer></script>
 
   <script type="application/ld+json">
   {
@@ -279,10 +281,21 @@
         <!-- Fixed-height box so loading the tool never shifts the page -->
         <div class="diag-shell" id="diag-root" aria-live="polite">
           <div class="diag-intro diag-intro-grid">
-            <div>
+            <div class="diag-intro-main">
               <p>See where your people infrastructure stands across People, Operations, and Processes — and which pillar is most likely to break next.</p>
-              <button class="btn btn-primary" type="button" data-start-diagnostic>Start the diagnostic</button>
+              <div class="diag-start">
+                <button class="btn btn-primary" type="button" data-start-diagnostic>Start the diagnostic</button>
+                <p class="diag-assure">About 3 minutes · Private — nothing is sent unless you ask for the report</p>
+              </div>
               <noscript><p class="small">The diagnostic needs JavaScript turned on.</p></noscript>
+              <p class="diag-covers-title">What it covers</p>
+              <ul class="diag-covers">
+                <li><svg class="pic" aria-hidden="true"><use href="#ic-people"/></svg><span>Manager readiness<small>People</small></span></li>
+                <li><svg class="pic" aria-hidden="true"><use href="#ic-gear"/></svg><span>Multi-state compliance<small>Operations</small></span></li>
+                <li><svg class="pic" aria-hidden="true"><use href="#ic-bars"/></svg><span>New-hire ramp<small>Processes</small></span></li>
+                <li><svg class="pic" aria-hidden="true"><use href="#ic-gear"/></svg><span>People data &amp; attrition<small>Operations</small></span></li>
+                <li><svg class="pic" aria-hidden="true"><use href="#ic-people"/></svg><span>Leveling &amp; compensation<small>People · Processes</small></span></li>
+              </ul>
             </div>
             <div class="diag-sample" role="img" aria-label="Example result: 10 out of 20, Functional but fragile. People strongest, Processes weakest.">
               <p class="diag-sample-tag">Example result</p>
