@@ -70,6 +70,7 @@
   var FREE_DOMAINS = ['gmail.com','googlemail.com','yahoo.com','ymail.com','hotmail.com','outlook.com','live.com','msn.com',
     'icloud.com','me.com','mac.com','aol.com','proton.me','protonmail.com','gmx.com','yandex.com','mail.com','zoho.com'];
 
+  var ICONS = { People: 'ic-people', Operations: 'ic-gear', Processes: 'ic-bars' };
   var root = document.getElementById('diag-root');
   var answers = [];
   var step = 0;
@@ -163,7 +164,13 @@
       var bar = el('div', { class: 'pbar' + (tag === 'Weakest' ? ' weak' : ''), role: 'img',
         'aria-label': p + ': ' + Math.round(r.pct[p] * 100) + ' percent' + (tag ? ', ' + tag.toLowerCase() + ' pillar' : '') });
       for (var i = 0; i < 4; i++) bar.appendChild(el('span', { class: i < segs ? 'on' : '' }));
-      var label = el('div', { class: 'pbar-label' }, [el('span', { text: p }), tag ? el('em', { text: tag }) : null]);
+      var nameSpan = el('span');
+      var ic = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      ic.setAttribute('class', 'pic'); ic.setAttribute('aria-hidden', 'true');
+      var use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+      use.setAttribute('href', '#' + ICONS[p]); ic.appendChild(use);
+      nameSpan.appendChild(ic); nameSpan.appendChild(document.createTextNode(p));
+      var label = el('div', { class: 'pbar-label' }, [nameSpan, tag ? el('em', { text: tag }) : null]);
       bars.appendChild(el('div', null, [label, bar]));
     });
     root.appendChild(bars);

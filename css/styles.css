@@ -306,6 +306,24 @@ p { margin: 0 0 1rem; }
 .unlock .msg { font-size: .9rem; color: var(--white); margin: 0 0 10px; min-height: 1.2em; }
 .diag-restart { margin-top: 20px; }
 
+/* ---------- 02 · Example result + pillar icons ---------- */
+.diag-intro-grid { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; }
+.diag-sample { background: var(--gray); padding: 22px 22px 16px; }
+.diag-intro .diag-sample p { margin: 0; color: var(--navy); }
+.diag-intro .diag-sample .diag-sample-tag { font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--slate); margin-bottom: 10px; }
+.diag-intro .diag-sample .diag-sample-score { font-family: var(--serif); font-size: 2.6rem; line-height: 1; }
+.diag-intro .diag-sample-score small { font-family: var(--sans); font-size: .9rem; color: var(--muted); margin-left: 4px; }
+.diag-intro .diag-sample .diag-sample-tier { font-family: var(--serif); font-size: 1.1rem; margin: 6px 0 14px; }
+.mini { display: grid; grid-template-columns: 112px repeat(4, 1fr); gap: 3px; align-items: center; margin-bottom: 9px; font-size: .78rem; font-weight: 600; color: var(--navy); }
+.mini span { display: flex; align-items: center; gap: 7px; }
+.mini i { height: 7px; background: var(--white); }
+.mini i.on { background: var(--navy); }
+.mini.weak i.on { background: var(--slate); }
+.pic { width: 18px; height: 18px; fill: #1f263e; flex: none; }
+.pbar-label span { display: inline-flex; align-items: center; gap: 8px; }
+.pbar-label .pic { width: 22px; height: 22px; }
+@media (max-width: 760px) { .diag-intro-grid { grid-template-columns: 1fr; gap: 28px; } .diag-sample { max-width: 340px; } }
+
 /* ---------- F · Closing CTA ---------- */
 .cta-band { background: var(--gray); border-left: 4px solid var(--navy); padding: 48px; }
 .cta-band .statement { border: 0; padding: 0; }
