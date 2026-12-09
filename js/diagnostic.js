@@ -133,15 +133,18 @@
     });
     var pct = {};
     Object.keys(earned).forEach(function (p) { pct[p] = earned[p] / possible[p]; });
-    var order = Object.keys(pct).sort(function (a, b) { return pct[b] - pct[a]; });
+    var vals = Object.keys(pct).map(function (p) { return pct[p]; });
+    var hi = Math.max.apply(null, vals), lo = Math.min.apply(null, vals);
+    var strongest = Object.keys(pct).filter(function (p) { return pct[p] === hi; });
+    var weakest = Object.keys(pct).filter(function (p) { return pct[p] === lo; });
     var tier = TIERS.filter(function (t) { return total <= t.max; })[0];
-    return { total: total, pct: pct, strongest: order[0], weakest: order[order.length - 1], tier: tier };
+    return { total: total, pct: pct, strongest: strongest, weakest: weakest, even: hi === lo, tier: tier };
   }
 
   function renderResult() {
     clear();
     var r = compute();
-    var allEqual = r.pct[r.strongest] === r.pct[r.weakest];
+    var allEqual = r.even;
 
     root.appendChild(el('p', { class: 'diag-meta', text: 'Your result' }));
     root.appendChild(el('div', { class: 'diag-score' }, [
@@ -156,7 +159,7 @@
     var bars = el('div', { class: 'pillar-bars' });
     ['People', 'Operations', 'Processes'].forEach(function (p) {
       var segs = Math.round(r.pct[p] * 4);
-      var tag = allEqual ? '' : (p === r.strongest ? 'Strongest' : (p === r.weakest ? 'Weakest' : ''));
+      var tag = allEqual ? '' : (r.strongest.indexOf(p) !== -1 ? 'Strongest' : (r.weakest.indexOf(p) !== -1 ? 'Weakest' : ''));
       var bar = el('div', { class: 'pbar' + (tag === 'Weakest' ? ' weak' : ''), role: 'img',
         'aria-label': p + ': ' + Math.round(r.pct[p] * 100) + ' percent' + (tag ? ', ' + tag.toLowerCase() + ' pillar' : '') });
       for (var i = 0; i < 4; i++) bar.appendChild(el('span', { class: i < segs ? 'on' : '' }));
@@ -193,8 +196,8 @@
         email: email,
         score: r.total + ' / 20',
         tier: r.tier.name,
-        strongest_pillar: allEqual ? 'Even' : r.strongest,
-        weakest_pillar: allEqual ? 'Even' : r.weakest,
+        strongest_pillar: allEqual ? 'Even' : r.strongest.join(' & '),
+        weakest_pillar: allEqual ? 'Even' : r.weakest.join(' & '),
         people_pct: Math.round(r.pct.People * 100),
         operations_pct: Math.round(r.pct.Operations * 100),
         processes_pct: Math.round(r.pct.Processes * 100),
