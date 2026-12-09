@@ -227,12 +227,20 @@
       });
     });
 
+    var preview = el('figure', { class: 'unlock-preview' }, [
+      el('img', { src: 'assets/report-preview.png', width: '594', height: '702', loading: 'lazy',
+        alt: 'Sample of the two-page PDF breakdown report: score, tier, pillar-by-pillar analysis, three risks and first two moves.' }),
+      el('figcaption', { text: 'Sample report' })
+    ]);
     root.appendChild(el('div', { class: 'unlock' }, [
-      el('h4', { text: 'Want the full breakdown?' }),
-      el('p', { text: 'Your score shows where you stand. The detailed report shows why — a pillar-by-pillar analysis of your specific answers, the three risks most likely to bite a company at your stage, and the first two moves we\'d make in your first 30 days. Sent as a short PDF, no call required.' }),
-      form,
-      msg,
-      el('p', { class: 'fine', text: "We'll send one report. If it's useful and you want to talk, you'll know where to find us." })
+      el('div', { class: 'unlock-copy' }, [
+        el('h4', { text: 'Want the full breakdown?' }),
+        el('p', { text: 'Your score shows where you stand. The detailed report shows why — a pillar-by-pillar analysis of your specific answers, the three risks most likely to bite a company at your stage, and the first two moves we\'d make in your first 30 days. Sent as a short PDF, no call required.' }),
+        form,
+        msg,
+        el('p', { class: 'fine', text: "We'll send one report. If it's useful and you want to talk, you'll know where to find us." })
+      ]),
+      preview
     ]));
 
     var again = el('button', { type: 'button', class: 'btn btn-ghost btn-sm diag-restart', text: 'Retake the diagnostic' });

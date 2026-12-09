@@ -302,6 +302,15 @@ p { margin: 0 0 1rem; }
 }
 .unlock button[disabled] { opacity: .6; cursor: wait; }
 @media (max-width: 600px) { .unlock { padding: 24px 20px; } }
+.unlock { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 28px; align-items: center; }
+.unlock-copy { min-width: 0; }
+.unlock-preview { margin: 0; text-align: center; }
+.unlock-preview img { display: block; width: 100%; height: auto; }
+.unlock-preview figcaption { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #8F9AAE; margin-top: 2px; }
+@media (max-width: 760px) {
+  .unlock { grid-template-columns: 1fr; gap: 8px; }
+  .unlock-preview { order: -1; width: 170px; margin: -8px auto 4px; }
+}
 .unlock .fine { font-size: .8rem; color: #8F9AAE; margin: 0; }
 .unlock .msg { font-size: .9rem; color: var(--white); margin: 0 0 10px; min-height: 1.2em; }
 .diag-restart { margin-top: 20px; }
