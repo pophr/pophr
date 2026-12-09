@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Add a <url> line for each new page. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bepeoplecentric.com/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/services/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/services/benefits-open-enrollment/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/services/performance-reviews/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/services/hris-implementation/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/services/enps/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/services/multi-state-compliance/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/resources/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/resources/what-is-fractional-hr/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/resources/open-enrollment-checklist/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bepeoplecentric.com/resources/hiring-remote-employee-another-state/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
