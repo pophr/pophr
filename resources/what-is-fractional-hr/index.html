@@ -18,10 +18,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-  <link rel="stylesheet" href="/css/styles.css?v=20261209a">
-  <script>window.POPHR_V = '20261209a';</script>
-  <script src="/js/config.js?v=20261209a"></script>
-  <script src="/js/main.js?v=20261209a" defer></script>
+  <link rel="stylesheet" href="/css/styles.css?v=20261209f">
+  <script>window.POPHR_V = '20261209f';</script>
+  <script src="/js/config.js?v=20261209f"></script>
+  <script src="/js/main.js?v=20261209f" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,10 +33,17 @@
       "datePublished": "2026-12-09",
       "dateModified": "2026-12-09",
       "author": {
-        "@type": "ProfessionalService",
-        "name": "POP HR",
-        "url": "https://bepeoplecentric.com/",
-        "telephone": "+1-682-352-5678"
+        "@type": "Person",
+        "name": "Courtney Lomonaco",
+        "jobTitle": "Founder, HR & Operations Leader",
+        "url": "https://bepeoplecentric.com/about/",
+        "sameAs": [
+          "https://www.linkedin.com/in/courtney-lomonaco/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "POP HR"
+        }
       },
       "publisher": {
         "@type": "ProfessionalService",
@@ -83,15 +90,19 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="header-logo" href="/" aria-label="POP HR home">
-        <img src="/assets/pop-hr-logo.svg?v=20261209a" alt="POP HR — People · Operations · Processes" width="376" height="102">
+        <img src="/assets/pop-hr-logo.svg?v=20261209f" alt="POP HR — People · Operations · Processes" width="376" height="102">
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="/#system">The System</a>
         <a href="/services/">Services</a>
         <a href="/#how-we-work">How We Work</a>
         <a href="/#diagnostic">Diagnostic</a>
+        <a href="/about/">About</a>
       </nav>
-      <a class="btn btn-primary btn-sm" data-booking href="/#book">Book a Strategy Call</a>
+      <a class="btn btn-primary btn-sm" data-booking href="/#book">Book a<span class="hide-xs"> Strategy</span> Call</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
@@ -100,7 +111,7 @@
       <div class="container article-wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/resources/">Resources</a><span aria-hidden="true">/</span><span aria-current="page">What is fractional HR? A guide for growing companies</span></nav>
         <h1 class="svc-h1">What is fractional HR? A guide for growing companies.</h1>
-        <p class="article-meta">By POP HR · December 9, 2026</p>
+        <p class="article-meta">By <a href="/about/">Courtney Lomonaco</a>, Founder of POP HR · December 9, 2026</p>
         <p class="article-lead">Fractional HR gives a growing company senior HR leadership part time, for a monthly retainer or a defined project, instead of a full-time executive salary. It fills the gap between an HR administrator and a full-time Chief People Officer.</p>
         <div class="article-body">
 <h2>Fractional HR, defined</h2>
@@ -112,10 +123,10 @@
 <table class="compare">
 <thead><tr><th scope="col">Option</th><th scope="col">What you get</th><th scope="col">Best for</th></tr></thead>
 <tbody>
-<tr><th scope="row">HR generalist or admin</th><td>Day-to-day tasks: onboarding paperwork, benefits questions, records</td><td>Execution, when strategy is already set</td></tr>
-<tr><th scope="row">Full-time CPO or CHRO</th><td>A senior executive dedicated to your company</td><td>Larger companies with enough strategic work for a full-time role</td></tr>
-<tr><th scope="row">PEO</th><td>Payroll, benefits access and some compliance support, through a co-employment model</td><td>Administrative coverage, not leadership</td></tr>
-<tr><th scope="row" class="pop">Fractional HR</th><td class="pop">Senior leadership that owns your people strategy and systems, part time</td><td class="pop">Companies with roughly 10–500 employees that need executive judgment without a full-time executive</td></tr>
+<tr><th scope="row">HR generalist or admin</th><td data-label="What you get">Day-to-day tasks: onboarding paperwork, benefits questions, records</td><td data-label="Best for">Execution, when strategy is already set</td></tr>
+<tr><th scope="row">Full-time CPO or CHRO</th><td data-label="What you get">A senior executive dedicated to your company</td><td data-label="Best for">Larger companies with enough strategic work for a full-time role</td></tr>
+<tr><th scope="row">PEO</th><td data-label="What you get">Payroll, benefits access and some compliance support, through a co-employment model</td><td data-label="Best for">Administrative coverage, not leadership</td></tr>
+<tr><th scope="row" class="pop">Fractional HR</th><td data-label="What you get" class="pop">Senior leadership that owns your people strategy and systems, part time</td><td data-label="Best for" class="pop">Companies with roughly 10–500 employees that need executive judgment without a full-time executive</td></tr>
 </tbody></table></div>
 
 <h2>Signs your company is ready for fractional HR</h2>
@@ -165,6 +176,8 @@
         <p class="brand-name">POP HR</p>
         <p class="footer-tagline">Fractional HR for companies with 10–500 employees.</p>
         <p class="footer-contact"><a href="tel:+16823525678">682-352-5678</a></p>
+        <p class="footer-contact"><a href="mailto:courtney@pophr.me">courtney@pophr.me</a></p>
+        <p class="footer-contact"><a href="https://www.linkedin.com/in/courtney-lomonaco/" rel="noopener">LinkedIn</a></p>
       </div>
       <nav class="footer-services" aria-label="Services">
         <p class="footer-h">Services</p>

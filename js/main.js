@@ -2,6 +2,28 @@
 (function () {
   var cfg = window.POPHR_CONFIG || {};
 
+  // 0) Mobile menu: open/close, close on link tap, Escape, or widening the window
+  var header = document.querySelector('.site-header');
+  var toggle = header && header.querySelector('.nav-toggle');
+  if (toggle) {
+    var setOpen = function (open) {
+      header.classList.toggle('nav-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    toggle.addEventListener('click', function () { setOpen(!header.classList.contains('nav-open')); });
+    header.querySelectorAll('.site-nav a').forEach(function (a) {
+      a.addEventListener('click', function () { setOpen(false); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && header.classList.contains('nav-open')) { setOpen(false); toggle.focus(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (header.classList.contains('nav-open') && !header.contains(e.target)) setOpen(false);
+    });
+    window.addEventListener('resize', function () { if (window.innerWidth > 980) setOpen(false); });
+  }
+
   // 1) Point every "Book a Strategy Call" button at the booking link
   if (cfg.bookingUrl && cfg.bookingUrl.indexOf('YOUR-LINK') === -1) {
     document.querySelectorAll('[data-booking]').forEach(function (a) {

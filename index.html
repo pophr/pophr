@@ -33,39 +33,83 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"></noscript>
 
-  <link rel="stylesheet" href="css/styles.css?v=20261209a">
+  <link rel="stylesheet" href="css/styles.css?v=20261209f">
 
   <!-- Site version: change this whenever you publish, so browsers fetch fresh files -->
-  <script>window.POPHR_V = '20261209a';</script>
+  <script>window.POPHR_V = '20261209f';</script>
   <!-- Site settings (links, hooks). Tiny local file. -->
-  <script src="js/config.js?v=20261209a"></script>
-  <script src="js/main.js?v=20261209a" defer></script>
-  <script src="js/logo-anim.js?v=20261209a" defer></script>
+  <script src="js/config.js?v=20261209f"></script>
+  <script src="js/main.js?v=20261209f" defer></script>
+  <script src="js/logo-anim.js?v=20261209f" defer></script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "POP HR",
-    "alternateName": "POP HR — People · Operations · Processes",
-    "url": "https://bepeoplecentric.com/",
-    "logo": "https://bepeoplecentric.com/assets/pop-hr-logo.png",
-    "image": "https://bepeoplecentric.com/assets/social-card.png",
-    "telephone": "+1-682-352-5678",
-    "description": "Fractional HR leadership for companies scaling from 10 to 500 employees, owning the people operating system across People, Operations, and Processes.",
-    "slogan": "A people foundation built to scale.",
-    "areaServed": { "@type": "Country", "name": "United States" },
-    "knowsAbout": ["Fractional HR", "People operations", "HR compliance", "Compensation and leveling", "Performance management", "Employee onboarding", "HRIS implementation", "eNPS"],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Engagement models",
-      "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fractional Core", "description": "12–24 month retainer: fractional HR leadership that owns the people operating system." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fractional Integrated", "description": "12–24 month retainer: everything in Fractional Core plus day-to-day people operations execution." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Project-Based Solutions", "description": "Fixed-fee projects such as benefits design and open enrollment, performance reviews, HRIS setup or migration, and eNPS administration." } }
-      ]
-    }
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "POP HR",
+  "alternateName": "POP HR — People · Operations · Processes",
+  "url": "https://bepeoplecentric.com/",
+  "logo": "https://bepeoplecentric.com/assets/pop-hr-logo.png",
+  "image": "https://bepeoplecentric.com/assets/social-card.png",
+  "telephone": "+1-682-352-5678",
+  "description": "Fractional HR leadership for companies scaling from 10 to 500 employees, owning the people operating system across People, Operations, and Processes.",
+  "slogan": "A people foundation built to scale.",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "knowsAbout": [
+    "Fractional HR",
+    "People operations",
+    "HR compliance",
+    "Compensation and leveling",
+    "Performance management",
+    "Employee onboarding",
+    "HRIS implementation",
+    "eNPS"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Engagement models",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fractional Core",
+          "description": "12–24 month retainer: fractional HR leadership that owns the people operating system."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fractional Integrated",
+          "description": "12–24 month retainer: everything in Fractional Core plus day-to-day people operations execution."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Project-Based Solutions",
+          "description": "Fixed-fee projects such as benefits design and open enrollment, performance reviews, HRIS setup or migration, and eNPS administration."
+        }
+      }
+    ]
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Courtney Lomonaco",
+    "jobTitle": "Founder, HR & Operations Leader",
+    "image": "https://bepeoplecentric.com/assets/courtney-lomonaco.jpg",
+    "url": "https://bepeoplecentric.com/about/",
+    "sameAs": [
+      "https://www.linkedin.com/in/courtney-lomonaco/"
+    ]
+  },
+  "email": "courtney@pophr.me"
+}
   </script>
 </head>
 <body>
@@ -83,13 +127,17 @@
       <a class="header-logo" href="./" aria-label="POP HR home">
         <img src="assets/pop-hr-logo.svg" alt="POP HR — People · Operations · Processes" width="376" height="102">
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="#system">The System</a>
         <a href="services/">Services</a>
         <a href="#how-we-work">How We Work</a>
         <a href="#diagnostic">Diagnostic</a>
+        <a href="about/">About</a>
       </nav>
-      <a class="btn btn-primary btn-sm" data-booking href="#book">Book a Strategy Call</a>
+      <a class="btn btn-primary btn-sm" data-booking href="#book">Book a<span class="hide-xs"> Strategy</span> Call</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
@@ -200,12 +248,12 @@
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Strategic altitude</th><td>Executive</td><td>Task-level</td><td class="pop">Executive</td></tr>
-              <tr><th scope="row">Cost (annual)</th><td>$300K–$400K+</td><td>$70K–$110K</td><td class="pop">A fraction of a full hire</td></tr>
-              <tr><th scope="row">Time to impact</th><td>Months (hire + ramp)</td><td>Limited ceiling</td><td class="pop">Weeks</td></tr>
-              <tr><th scope="row">Model</th><td>Headcount</td><td>Hours / support</td><td class="pop">Operating system, owned</td></tr>
-              <tr><th scope="row">Board / leadership fluency</th><td>Yes</td><td>Rarely</td><td class="pop">Yes</td></tr>
-              <tr><th scope="row">Scale up / down</th><td>Rigid</td><td>Rigid</td><td class="pop">Flexible by design</td></tr>
+              <tr><th scope="row">Strategic altitude</th><td data-label="Full-time CPO">Executive</td><td data-label="HR admin / generalist">Task-level</td><td data-label="POP HR (fractional)" class="pop">Executive</td></tr>
+              <tr><th scope="row">Cost (annual)</th><td data-label="Full-time CPO">$300K–$400K+</td><td data-label="HR admin / generalist">$70K–$110K</td><td data-label="POP HR (fractional)" class="pop">A fraction of a full hire</td></tr>
+              <tr><th scope="row">Time to impact</th><td data-label="Full-time CPO">Months (hire + ramp)</td><td data-label="HR admin / generalist">Limited ceiling</td><td data-label="POP HR (fractional)" class="pop">Weeks</td></tr>
+              <tr><th scope="row">Model</th><td data-label="Full-time CPO">Headcount</td><td data-label="HR admin / generalist">Hours / support</td><td data-label="POP HR (fractional)" class="pop">Operating system, owned</td></tr>
+              <tr><th scope="row">Board / leadership fluency</th><td data-label="Full-time CPO">Yes</td><td data-label="HR admin / generalist">Rarely</td><td data-label="POP HR (fractional)" class="pop">Yes</td></tr>
+              <tr><th scope="row">Scale up / down</th><td data-label="Full-time CPO">Rigid</td><td data-label="HR admin / generalist">Rigid</td><td data-label="POP HR (fractional)" class="pop">Flexible by design</td></tr>
             </tbody>
           </table>
         </div>
@@ -272,8 +320,31 @@
       </div>
     </section>
 
+    <!-- ============ WHO YOU'LL WORK WITH ============ -->
+    <section class="section" id="founder">
+      <div class="container founder">
+        <figure class="founder-photo">
+          <picture><source srcset="assets/courtney-lomonaco.webp?v=20261209f" type="image/webp"><img class="headshot" src="assets/courtney-lomonaco.jpg?v=20261209f" alt="Courtney Lomonaco, founder of POP HR" width="640" height="800" loading="lazy"></picture>
+        </figure>
+        <div>
+          <p class="eyebrow">Who you'll work with</p>
+          <h2 class="statement">Courtney Lomonaco, founder and your fractional HR leader.</h2>
+          <p class="lede">Courtney brings more than 20 years across HR and business operations, from leading people operations to scaling multi-location companies. You work with her directly, not a rotating bench of consultants.</p>
+          <ul class="founder-stats">
+            <li><strong>20+ years</strong><span>in HR and business operations</span></li>
+            <li><strong>20 → 60</strong><span>new locations a year at a national franchise brand</span></li>
+            <li><strong>$18M → $33M</strong><span>division growth at a national retailer</span></li>
+          </ul>
+          <div class="cta-row">
+            <a class="text-link" href="about/">More about Courtney →</a>
+            <a class="text-link" href="https://www.linkedin.com/in/courtney-lomonaco/" rel="noopener">LinkedIn →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ 02 · THE 3-MINUTE DIAGNOSTIC ============ -->
-    <section class="section" id="diagnostic">
+    <section class="section section-gray" id="diagnostic">
       <div class="container">
         <p class="eyebrow">The 3-Minute People Ops Diagnostic</p>
         <h2 class="statement">A free HR assessment: five questions, your score instantly, no email required.</h2>
@@ -330,6 +401,8 @@
         <p class="brand-name">POP HR</p>
         <p class="footer-tagline">Fractional HR for companies with 10–500 employees.</p>
         <p class="footer-contact"><a href="tel:+16823525678">682-352-5678</a></p>
+        <p class="footer-contact"><a href="mailto:courtney@pophr.me">courtney@pophr.me</a></p>
+        <p class="footer-contact"><a href="https://www.linkedin.com/in/courtney-lomonaco/" rel="noopener">LinkedIn</a></p>
       </div>
       <nav class="footer-services" aria-label="Services">
         <p class="footer-h">Services</p>
